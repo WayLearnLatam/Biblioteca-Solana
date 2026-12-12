@@ -8,7 +8,7 @@ pub mod biblioteca {
 
     //////////////////////////// Instruccion: Crear Biblioteca /////////////////////////////////////
     /*
-    Permite la creacion de una PDA (Program Derived Adress), un tipo especial de cuenta en solana que permite prescindir 
+    Permite la creacion de una PDA (Program Derived Address), un tipo especial de cuenta en solana que permite prescindir 
     del uso de llaves privadas para la firma de transacciones. 
 
     Esta cuenta contendra el objeto (struct) de tipo Biblioteca donde podremos almacenar los Libros. 
